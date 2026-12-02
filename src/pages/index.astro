@@ -6,7 +6,6 @@ import * as i18n from "src/i18n";
 import Head from "@components/Head.astro";
 import envelope from "@assets/img/icon/envelope-regular.svg";
 import linkedin from "@assets/img/icon/linkedin.svg";
-import telegram from "@assets/img/icon/telegram.svg";
 import ogImage from "@assets/img/thumbnail.webp";
 
 const lang = i18n.local(Astro.url.pathname);
@@ -51,16 +50,16 @@ const t = i18n.t(lang, {
 		en: "future"
 	},
 	certs: {
-		en: "Google Certificates"
+		en: "Google AI Certificates"
 	},
 	aiFocused: {
-		en: "AI Focused"
+		en: "Merged Open-Source PRs"
 	},
 	yearsLearning: {
-		en: "Year Learning"
+		en: "Security Tools on GitHub"
 	},
 	curiosity: {
-		en: "Curiosity"
+		en: "Scam-Awareness Shorts"
 	},
 	thats: {
 		en: "That's a lo"
@@ -75,7 +74,7 @@ const t = i18n.t(lang, {
 		en: "I just hope to make this world a little different."
 	},
 	title: {
-		en: "AI Enthusiast | Web Developer"
+		en: "BCA Student · Learning Cybersecurity · Open-Source Contributor"
 	},
 	project: {
 		en: "Certs"
@@ -140,7 +139,7 @@ const t = i18n.t(lang, {
 						</div>
 						<div>
 							<div class="data-number">
-								<span class="number" data-n="100">0</span>%
+								<span class="number" data-n="3">0</span>
 							</div>
 							<div class="data-title">{t.aiFocused}</div>
 						</div>
@@ -149,13 +148,13 @@ const t = i18n.t(lang, {
 					<div class="data-container">
 						<div>
 							<div class="data-number">
-								<span class="number" data-n="1">0</span>
+								<span class="number" data-n="3">0</span>
 							</div>
 							<div class="data-title">{t.yearsLearning}</div>
 						</div>
 						<div>
 							<div class="data-number">
-								<span class="number" data-n="999">0</span>∞
+								<span class="number" data-n="6">0</span>
 							</div>
 							<div class="data-title">{t.curiosity}</div>
 						</div>
@@ -188,8 +187,10 @@ const t = i18n.t(lang, {
 						</div>
 						<div class="social-links aos">
 							<a href="mailto:patelgaurav0508@gmail.com"><img src={envelope.src} alt="Mail" /></a>
-							<a href="https://www.linkedin.com/in/gaurav-patel-56437a3b9/" target="_blank"><img src={linkedin.src} alt="LinkedIn" /></a>
-							<a href="https://t.me/founder001" target="_blank"><img src={telegram.src} alt="Telegram" /></a>
+							<a href="https://www.linkedin.com/in/gaurav-patel-56437a3b9/" target="_blank" rel="noopener"><img src={linkedin.src} alt="LinkedIn" /></a>
+							<a href="https://github.com/Iamgs05" target="_blank" rel="noopener">GitHub</a>
+							<a href="https://github.com/Iamgs05/cyber-starter-toolkit" target="_blank" rel="noopener">cyber-starter-toolkit</a>
+							<a href="https://www.youtube.com/@ScamXRayIndia" target="_blank" rel="noopener">Scam X-Ray</a>
 						</div>
 					</div>
 				</div>
