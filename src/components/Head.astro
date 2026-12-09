@@ -1,15 +1,18 @@
 ---
-const { i18n = [], path = "", favicon = true, ga = false, title, description, image, theme = "#000" } = Astro.props;
+const { i18n = [], path = "", favicon = true, ga = false, title, description, image, theme = "#000", jsonld = null, noindex = false } = Astro.props;
+const SITE = "https://iamgs05.github.io/gaurav-patel-portfolio";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const pagePath = path ? `/${path.replace(/^\/|\/$/g, "")}/` : "/";
 const links = i18n
 	.map(lang => {
 		const url = lang === "en" ? "" : "/" + lang;
-		return `<link rel="alternate" hreflang="${lang}" href="https://iamgs05.github.io${url}/${path}" />`;
+		return `<link rel="alternate" hreflang="${lang}" href="${SITE}${url}${pagePath}" />`;
 	})
 	.join("\n");
 
-const xDefault = `<link rel="alternate" hreflang="x-default" href="https://iamgs05.github.io/${path}" />`;
-const canonical = `https://iamgs05.github.io/${path}`;
-const fullImage = `https://iamgs05.github.io${image}`;
+const xDefault = `<link rel="alternate" hreflang="x-default" href="${SITE}${pagePath}" />`;
+const canonical = `${SITE}${pagePath}`;
+const fullImage = image ? (image.startsWith("http") ? image : `https://iamgs05.github.io${image}`) : "";
 ---
 
 <!-- Meta tags -->
@@ -18,11 +21,20 @@ const fullImage = `https://iamgs05.github.io${image}`;
 
 {title && <title>{title}</title>}
 {description && <meta name="description" content={description} />}
+{canonical && !noindex && <link rel="canonical" href={canonical} />}
+{noindex && <meta name="robots" content="noindex" />}
+<meta name="author" content="Gaurav Jitendra Sankhala" />
+<meta property="og:type" content="profile" />
+<meta property="og:site_name" content="Gaurav Jitendra Sankhala" />
 {title && <meta property="og:title" content={title} />}
 {canonical && <meta property="og:url" content={canonical} />}
 {fullImage && image && <meta property="og:image" content={fullImage} />}
 {description && <meta property="og:description" content={description} />}
 {theme && <meta name="theme-color" content={theme} />}
+<meta name="twitter:card" content="summary_large_image" />
+{title && <meta name="twitter:title" content={title} />}
+{description && <meta name="twitter:description" content={description} />}
+{jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
 
 <!-- i18n alternate links -->
 <Fragment set:html={`${links}\n${xDefault}`} />
@@ -31,7 +43,7 @@ const fullImage = `https://iamgs05.github.io${image}`;
 {
 	favicon && (
 		<>
-			<link rel="icon" type="image/svg+xml" href="/logo.svg" />
+			<link rel="icon" type="image/svg+xml" href={`${base}/logo.svg`} />
 		</>
 	)
 }

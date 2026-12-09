@@ -10,13 +10,13 @@ import ogImage from "@assets/img/thumbnail.webp";
 const lang = i18n.local(Astro.url.pathname);
 const t = i18n.t(lang, {
 	title: {
-		en: "About - Gaurav Patel"
+		en: "About Gaurav Jitendra Sankhala (Gaurav Patel)"
 	},
 	gauravpatel: {
-		en: "Gaurav Patel"
+		en: "Gaurav Jitendra Sankhala"
 	},
 	description: {
-		en: "I'm Gaurav Patel, a passionate AI & Generative AI enthusiast from Nashik, India. I believe artificial intelligence is the most transformative technology of our generation."
+		en: "I'm Gaurav Jitendra Sankhala (also known as Gaurav Patel), a first-year BCA student at K.K. Wagh College, Nashik. I'm learning cybersecurity, contributing fixes to open-source projects on GitHub, and exploring AI & Generative AI."
 	},
 	location: {
 		en: "Nashik, Maharashtra, India"
@@ -77,7 +77,7 @@ const t = i18n.t(lang, {
 
 <html lang={lang}>
 	<head>
-		<Head i18n={t.t} title={t.title} description={t.description} theme="#333" image={ogImage.src} />
+		<Head i18n={t.t} path="about" title={t.title} description={t.description} theme="#333" image={ogImage.src} />
 	</head>
 
 	<body style="background-color: #000">
@@ -157,6 +157,8 @@ const t = i18n.t(lang, {
 				<li><a href="https://github.com/pokemon-unbound-de/glyphwerk/pull/36" target="_blank" rel="noopener">glyphwerk #36</a>: clean error for invalid hex input (merged)</li>
 				<li><a href="https://github.com/GuiDobelin/citerag/pull/67" target="_blank" rel="noopener">citerag #67</a>: added a keygen command for API keys (merged)</li>
 				<li><a href="https://github.com/TencentCloud/octop-memory/pull/94" target="_blank" rel="noopener">TencentCloud/octop-memory #94</a>: --json flag for atom list and recall (merged 3 Dec 2026)</li>
+				<li><a href="https://github.com/doobidoo/mcp-memory-service/pull/2192" target="_blank" rel="noopener">doobidoo/mcp-memory-service #2192</a>: removed unused project_id argument from memory_bootstrap_profile schema (merged 3 Dec 2026)</li>
+				<li><a href="https://github.com/wheelgap/wheelgap/pull/963" target="_blank" rel="noopener">wheelgap #963</a>: build_needs key in --explain --build-info --json output (merged 7 Dec 2026)</li>
 				<li><a href="https://github.com/Iamgs05/cyber-starter-toolkit" target="_blank" rel="noopener">cyber-starter-toolkit</a>: scam-link checker, password checker, port scanner (Python)</li>
 			</ul>
 			<div class="github"></div>

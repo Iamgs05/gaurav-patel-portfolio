@@ -11,10 +11,13 @@ import ogImage from "@assets/img/thumbnail.webp";
 const lang = i18n.local(Astro.url.pathname);
 const t = i18n.t(lang, {
 	name: {
-		en: "Gaurav Patel"
+		en: "Gaurav Jitendra Sankhala"
+	},
+	pageTitle: {
+		en: "Gaurav Jitendra Sankhala (Gaurav Patel) | BCA Student, Cybersecurity Learner, Open-Source Contributor"
 	},
 	description: {
-		en: "Gaurav Patel is a first-year BCA student at K.K. Wagh College, an AI & Generative AI enthusiast, and a web developer from Nashik, India."
+		en: "Gaurav Jitendra Sankhala (also known as Gaurav Patel) is a first-year BCA student at K.K. Wagh College, Nashik, learning cybersecurity, an open-source contributor with 6 merged pull requests, and an AI & Generative AI enthusiast."
 	},
 	thisIs: {
 		en: "This is "
@@ -83,11 +86,38 @@ const t = i18n.t(lang, {
 		en: "About"
 	}
 });
+const personLd = {
+	"@context": "https://schema.org",
+	"@type": "ProfilePage",
+	"url": "https://iamgs05.github.io/gaurav-patel-portfolio/",
+	"name": "Gaurav Jitendra Sankhala - Portfolio",
+	"mainEntity": {
+		"@type": "Person",
+		"@id": "https://iamgs05.github.io/gaurav-patel-portfolio/#person",
+		"name": "Gaurav Jitendra Sankhala",
+		"alternateName": ["Gaurav Patel", "Gaurav Sankhala"],
+		"givenName": "Gaurav",
+		"familyName": "Sankhala",
+		"url": "https://iamgs05.github.io/gaurav-patel-portfolio/",
+		"jobTitle": "BCA Student",
+		"description": "First-year BCA student at K.K. Wagh College, Nashik, learning cybersecurity and contributing to open-source projects.",
+		"affiliation": {
+			"@type": "CollegeOrUniversity",
+			"name": "K.K. Wagh Arts, Commerce, Science and Computer Science College, Nashik"
+		},
+		"homeLocation": { "@type": "Place", "name": "Nashik, Maharashtra, India" },
+		"knowsAbout": ["Cybersecurity", "Python", "Open-source software", "Generative AI"],
+		"sameAs": [
+			"https://github.com/Iamgs05",
+			"https://www.linkedin.com/in/gaurav-patel-56437a3b9/"
+		]
+	}
+};
 ---
 
 <html lang={lang}>
 	<head>
-		<Head i18n={t.t} path="" title={t.name} description={t.description} image={ogImage.src} theme="#333" />
+		<Head i18n={t.t} path="" title={t.pageTitle} description={t.description} image={ogImage.src} theme="#333" jsonld={personLd} />
 		<script src="@assets/intro/main.js"></script>
 		<script src="@assets/intro/earth.js"></script>
 	</head>
@@ -97,7 +127,7 @@ const t = i18n.t(lang, {
 		<Nav blur={false} />
 		<main>
 			<header>
-				<div class="big-title">GP</div>
+				<div class="big-title">GS</div>
 			</header>
 			<div id="space">
 				<div id="intro">
@@ -139,7 +169,7 @@ const t = i18n.t(lang, {
 						</div>
 						<div>
 							<div class="data-number">
-								<span class="number" data-n="4">0</span>
+								<span class="number" data-n="6">0</span>
 							</div>
 							<div class="data-title">{t.aiFocused}</div>
 						</div>
@@ -195,7 +225,7 @@ const t = i18n.t(lang, {
 					</div>
 				</div>
 				<div id="output"></div>
-				<footer>© 2026 by Gaurav Patel</footer>
+				<footer>© 2026 by Gaurav Jitendra Sankhala</footer>
 			</div>
 		</main>
 		<script src="@assets/intro/style.js"></script>
