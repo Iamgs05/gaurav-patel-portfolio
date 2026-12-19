@@ -19,4 +19,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://iamgs05.github.io/gaurav-patel-portfolio/sitemap-index.xml
+Sitemap: https://iamgs.loc.cc/sitemap-index.xml

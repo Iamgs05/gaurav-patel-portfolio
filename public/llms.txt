@@ -13,7 +13,7 @@
 - Certificates: 8 Google AI certificates on Coursera (2026)
 
 ## Official links
-- Portfolio: https://iamgs05.github.io/gaurav-patel-portfolio/
-- About: https://iamgs05.github.io/gaurav-patel-portfolio/about/
+- Portfolio (primary): https://iamgs.loc.cc/
+- About: https://iamgs.loc.cc/about/
 - GitHub: https://github.com/Iamgs05
 - LinkedIn: https://www.linkedin.com/in/gaurav-patel-56437a3b9/
