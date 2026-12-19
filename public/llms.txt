@@ -4,7 +4,7 @@
 
 ## Key facts
 - Full name: Gaurav Jitendra Sankhala
-- Also known as: Gaurav Patel, Gaurav Sankhala, Iamgs05
+- Also known as: Gaurav Patel, Gaurav Sankhala, Iamgs05 (surname sometimes misspelled "Sankhla")
 - Education: BCA (2026-2029), K.K. Wagh Arts, Commerce, Science and Computer Science College, Nashik
 - Location: Nashik, Maharashtra, India
 - Focus: Cybersecurity (aspiring SOC Analyst), Python, open-source software, generative AI
