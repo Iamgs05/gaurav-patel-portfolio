@@ -73,11 +73,23 @@ const t = i18n.t(lang, {
 		en: "Nashik, India · 2026–2029"
 	}
 });
+const faqLd = {
+	"@context": "https://schema.org",
+	"@type": "FAQPage",
+	"mainEntity": [{
+		"@type": "Question",
+		"name": "Who is Gaurav Jitendra Sankhala?",
+		"acceptedAnswer": {
+			"@type": "Answer",
+			"text": "Gaurav Jitendra Sankhala (also known as Gaurav Patel, GitHub: Iamgs05) is a first-year Bachelor of Computer Applications (BCA) student at K.K. Wagh College, Nashik, Maharashtra, India. He is learning cybersecurity, has 10 merged open-source pull requests on GitHub, built the Python cyber-starter-toolkit, and has completed 8 Google AI certificates on Coursera. His portfolio is https://iamgs05.github.io/gaurav-patel-portfolio/ and his GitHub is https://github.com/Iamgs05."
+		}
+	}]
+};
 ---
 
 <html lang={lang}>
 	<head>
-		<Head i18n={t.t} path="about" title={t.title} description={t.description} theme="#333" image={ogImage.src} />
+		<Head i18n={t.t} path="about" title={t.title} description={t.description} theme="#333" image={ogImage.src} jsonld={faqLd} />
 	</head>
 
 	<body style="background-color: #000">
@@ -151,6 +163,8 @@ const t = i18n.t(lang, {
 				<li>Maximize Productivity With AI Tools</li>
 				<li>Introduction to AI</li>
 			</ul>
+			<h2 class="awards">Who is Gaurav Jitendra Sankhala?</h2>
+			<p>Gaurav Jitendra Sankhala (also known as Gaurav Patel, GitHub: Iamgs05) is a first-year Bachelor of Computer Applications (BCA) student at K.K. Wagh College, Nashik, Maharashtra, India. He is learning cybersecurity, has 10 merged open-source pull requests on GitHub, built the Python cyber-starter-toolkit, and has completed 8 Google AI certificates on Coursera.</p>
 			<h2 class="awards">Open Source</h2>
 			<ul>
 				<li><a href="https://github.com/ManiraM-1/tarpit-guard/pull/37" target="_blank" rel="noopener">tarpit-guard #37</a>: added a --top N option (merged)</li>
@@ -160,6 +174,9 @@ const t = i18n.t(lang, {
 				<li><a href="https://github.com/doobidoo/mcp-memory-service/pull/2192" target="_blank" rel="noopener">doobidoo/mcp-memory-service #2192</a>: removed unused project_id argument from memory_bootstrap_profile schema (merged 3 Dec 2026)</li>
 				<li><a href="https://github.com/wheelgap/wheelgap/pull/963" target="_blank" rel="noopener">wheelgap #963</a>: build_needs key in --explain --build-info --json output (merged 7 Dec 2026)</li>
 				<li><a href="https://github.com/traceopt-ai/traceml/pull/728" target="_blank" rel="noopener">traceopt-ai/traceml #728</a>: p50, p95 and max Step Time across aligned steps (merged 7 Dec 2026)</li>
+				<li><a href="https://github.com/jordanallenlewis/rushes/pull/111" target="_blank" rel="noopener">jordanallenlewis/rushes #111</a>: defaulted rushes tools to the hyperframes tool (merged 12 Dec 2026)</li>
+				<li><a href="https://github.com/jordanallenlewis/rushes/pull/112" target="_blank" rel="noopener">jordanallenlewis/rushes #112</a>: strengthened the generated-docs test (merged 12 Dec 2026)</li>
+				<li><a href="https://github.com/kufeng76/compound-ops/pull/36" target="_blank" rel="noopener">kufeng76/compound-ops #36</a>: fixed a crash in the recent-failures report (merged 18 Dec 2026)</li>
 				<li><a href="https://github.com/Iamgs05/cyber-starter-toolkit" target="_blank" rel="noopener">cyber-starter-toolkit</a>: scam-link checker, password checker, port scanner (Python)</li>
 			</ul>
 			<div class="github"></div>
